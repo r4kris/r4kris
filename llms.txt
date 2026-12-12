@@ -58,9 +58,9 @@
 - [Projects](https://rakeshkrishnan.com/projects/): Personal tools, automations and experiments.
 - [Concepts & Diagrams](https://rakeshkrishnan.com/concepts/): Plain-language explanations with editable draw.io diagrams.
 - [AWS Cheatsheet](https://rakeshkrishnan.com/concepts/aws/): One-page visual reference to the essential AWS services, grouped by job.
-- [Infrastructure as Code (IaC) Terraform](https://rakeshkrishnan.com/concepts/iac-terraform/): Picture-first Terraform explainers.
-- [Terraform toy town](https://rakeshkrishnan.com/concepts/iac-terraform/terraform-basics/): Providers, modules and versions explained as building a toy town.
-- [S3 Terraform module explained](https://rakeshkrishnan.com/concepts/iac-terraform/s3-module/): The AWS S3 Terraform module in pictures, with a playground that writes the code.
+- [Building the cloud with Terraform](https://rakeshkrishnan.com/concepts/building-cloud-with-terraform/): Picture-first Terraform explainers.
+- [Terraform toy town](https://rakeshkrishnan.com/concepts/building-cloud-with-terraform/terraform-basics/): Providers, modules and versions explained as building a toy town.
+- [S3 Terraform module explained](https://rakeshkrishnan.com/concepts/building-cloud-with-terraform/s3-module/): The AWS S3 Terraform module in pictures, with a playground that writes the code.
 - [What is OOP?](https://rakeshkrishnan.com/concepts/what-is-oop/): Object oriented programming explained with toy robots.
 - [HTTP request lifecycle](https://rakeshkrishnan.com/concepts/http-request-lifecycle/): How a browser turns a URL into a rendered page.
 - [GitHub](https://github.com/r4kris): Source code, including this site.
